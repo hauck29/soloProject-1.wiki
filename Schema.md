@@ -1,1 +1,1 @@
-![](https://dbdiagram.io/d/61881276d5d522682dfc68df)
+![file:///Users/Tony/Desktop/soloSchema.pdf](file:///Users/Tony/Desktop/soloSchema.pdf)
