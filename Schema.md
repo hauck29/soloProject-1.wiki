@@ -1,1 +1,1 @@
-![file:///Users/Tony/Desktop/soloSchema.pdf](file:///Users/Tony/Desktop/soloSchema.pdf)
+![https://dbdiagram.io/d/61881276d5d522682dfc68df](file:///Users/Tony/Desktop/Screen%20Shot%202021-11-07%20at%2010.07.26%20AM.png)
