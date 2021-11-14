@@ -1,1 +1,1 @@
-![](file:///Users/Tony/appAcademy/5-Module-Resources/16-week/soloProject-1/backend/public/gitSchema/Screen%20Shot%202021-11-07%20at%2010.07.26%20AM.png)
+![](![Screen Shot 2021-11-07 at 10 07 26 AM](https://user-images.githubusercontent.com/87499167/141688453-32fa5531-3558-4dc8-b282-347bd28f08b8.png))
